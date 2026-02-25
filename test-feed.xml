@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Test Status Feed</title>
+
+  <entry>
+    <id>incident-004</id>
+    <title>Test API - Slow Response</title>
+    <updated>2026-02-25T19:00:00Z</updated>
+    <summary>
+      &lt;b&gt;Status:&lt;/b&gt; Service down.
+    </summary>
+  </entry>
+</feed>
