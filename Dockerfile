@@ -4,6 +4,6 @@ WORKDIR /app
 
 COPY . .
 
-RUN pip install -r requirements.txt
+RUN pip install feedparser beautifulsoup4
 
 CMD ["python", "monitor.py"]
